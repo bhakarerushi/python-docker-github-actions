@@ -6,10 +6,10 @@ import time
 
 print("Counter is started !!!!!!!! ")
 
-for i in range(100):
+for i in range(15):
 
     print(f"Tik - Tik : {i}")
 
-    time.sleep(5)
+    time.sleep(1)
 
 print("Counter is stopped !!!!!!!! ")
